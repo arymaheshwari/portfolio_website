@@ -1,6 +1,7 @@
 import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
+import './keyboard'
 import { StaticPortfolio } from './portfolio/StaticPortfolio'
 
 const App = lazy(() => import('./App'))
