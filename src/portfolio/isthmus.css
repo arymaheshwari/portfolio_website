@@ -1,0 +1,41 @@
+.isthmus-heading { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 28px; margin-bottom:24px; border:5px solid var(--ink); background:radial-gradient(#19161f22 1px,transparent 1px) 0 0 / 6px 6px,var(--red); box-shadow:7px 7px 0 var(--ink); }
+.isthmus-heading .portfolio-eyebrow { margin:0 0 12px; font-weight:700; }
+.portfolio-page .isthmus-heading h2 { font-size:clamp(45px,8cqw,104px); letter-spacing:1px; transform:rotate(-2deg); text-shadow:3px 3px 0 var(--paper); }
+.award-stickers { display:flex; align-items:center; flex-shrink:0; gap:18px; padding:4px 0; }
+.trophy-sticker { display:flex; flex-direction:column; align-items:center; justify-content:center; width:105px; height:116px; background:var(--paper); border:3px solid var(--ink); box-shadow:3px 3px 0 var(--ink); transform:rotate(-8deg); }
+.trophy-sticker svg { width:62px; height:62px; }.trophy-sticker > span { font:23px/1.2 Bangers,Impact,sans-serif; }
+.winner-sticker { display:flex; flex-direction:column; align-items:center; justify-content:center; width:145px; height:145px; padding:15px; color:var(--paper); background:var(--ink); border:5px double var(--paper); border-radius:50%; transform:rotate(10deg); box-shadow:0 0 0 3px var(--ink); text-align:center; }
+.winner-sticker > span { font:8px/1.6 ui-monospace,monospace; text-transform:uppercase; letter-spacing:1px; }.winner-sticker > strong { font:39px/1.2 Bangers,Impact,sans-serif; font-weight:400; color:#f3c44d; }
+.isthmus-feature { background:var(--paper); border:5px solid var(--ink); box-shadow:7px 7px 0 var(--ink); }
+.isthmus-titlebar { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 28px; border-bottom:4px solid var(--ink); }
+.portfolio-page .isthmus-titlebar h3 { font-size:68px; margin:6px 0 0; line-height:.95; }.isthmus-location { font:11px/1.8 ui-monospace,monospace; text-align:right; }
+.isthmus-story { display:grid; grid-template-columns:1.15fr 1fr; border-bottom:4px solid var(--ink); }
+.ems-panel { margin:0; position:relative; min-height:420px; overflow:hidden; background:#252531; border-right:4px solid var(--ink); }
+.ems-panel > img { display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:cover; object-position:center; }
+.ems-panel figcaption { position:absolute; top:18px; left:18px; right:18px; padding:10px 14px; width:fit-content; max-width:calc(100% - 36px); background:var(--paper); color:var(--ink); border:3px solid var(--ink); box-shadow:3px 3px 0 var(--red); font:clamp(25px,3.5cqw,43px)/1.05 Bangers,Impact,sans-serif; transform:rotate(-2deg); }
+.ems-scenario { position:absolute; bottom:18px; left:18px; padding:7px 10px; background:var(--ink); color:var(--paper); border:2px solid var(--paper); font:10px/1.5 ui-monospace,monospace; }
+.isthmus-brief { padding:28px; display:flex; flex-direction:column; justify-content:center; gap:18px; min-width:0; }
+.response-label { font:10px ui-monospace,monospace; text-transform:uppercase; color:#ac233a; letter-spacing:1.5px; }
+.isthmus-brief h4 { font:44px/.98 Bangers,Impact,sans-serif; font-weight:400; margin:0; }
+.isthmus-brief > p { font-size:13px; line-height:1.75; margin:0; max-width:420px; }
+.dispatch-steps { list-style:none; padding:0 !important; margin:0; border-top:2px solid var(--ink); }
+.portfolio-page .dispatch-steps li { display:flex; gap:14px; padding:15px 0; margin:0; border-bottom:1px solid #19161f33; }
+.dispatch-steps li > span { display:flex; align-items:center; justify-content:center; width:30px; height:30px; flex-shrink:0; background:var(--ink); color:var(--paper); font:20px Bangers,Impact,sans-serif; transform:rotate(-5deg); }
+.dispatch-steps strong { font-size:12px; }.dispatch-steps p { margin:3px 0 0; font-size:11px; }.isthmus-tech { font:9px/1.8 ui-monospace,monospace; }
+.isthmus-evidence { display:grid; grid-template-columns:1.1fr 1fr; gap:18px; padding:22px; background:radial-gradient(#19161f22 .8px,transparent 1px) 0 0 / 5px 5px,#e7dbb6; }
+.isthmus-shot { margin:0; min-width:0; border:3px solid var(--ink); background:var(--paper); box-shadow:3px 3px 0 var(--ink); }
+.shot-image { aspect-ratio:1.4; position:relative; overflow:hidden; background:#16232b; border-bottom:3px solid var(--ink); }
+.shot-image img { width:100%; height:100%; display:block; object-fit:cover; object-position:62% center; }
+.shot-image svg { width:100%; height:100%; display:block; overflow:hidden; }
+.panel-number { position:absolute; top:10px; left:10px; font:9px/1.4 ui-monospace,monospace; text-transform:uppercase; padding:5px 8px; background:var(--paper); color:var(--ink); border:2px solid var(--ink); transform:rotate(-2deg); }
+.isthmus-shot figcaption { display:flex; flex-direction:column; gap:5px; padding:14px; }.isthmus-shot figcaption strong { font:25px/1.1 Bangers,Impact,sans-serif; font-weight:400; }.isthmus-shot figcaption > span { font-size:11px; }
+.portfolio-page .more-projects-heading { display:table; font-size:35px; padding:12px 18px; margin:38px 0 22px; background:var(--paper); border:3px solid var(--ink); box-shadow:4px 4px 0 var(--ink); }
+.portfolio-projects.more-projects { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@container (max-width:900px) {
+ .award-stickers { gap:12px; }.trophy-sticker { width:80px; height:94px; }.trophy-sticker svg { width:47px; height:47px; }.trophy-sticker > span { font-size:19px; }.winner-sticker { width:110px; height:110px; padding:10px; }.winner-sticker > strong { font-size:30px; }.winner-sticker > span { font-size:7px; letter-spacing:.3px; }.isthmus-heading { padding:20px; gap:18px; }
+ .isthmus-story { grid-template-columns:1fr; }.ems-panel { min-height:340px; border-right:0; border-bottom:4px solid var(--ink); }.ems-panel > img { object-position:center 55%; }.isthmus-brief { padding:26px; }.isthmus-brief > p { max-width:none; }.isthmus-evidence { grid-template-columns:1fr; gap:22px; }.shot-image { aspect-ratio:1.65; }.portfolio-projects.more-projects { grid-template-columns:1fr; }
+}
+@container (max-width:580px) {
+ .isthmus-heading { flex-direction:column; align-items:flex-start; padding:20px 18px; gap:18px; }.portfolio-page .isthmus-heading h2 { font-size:clamp(43px,12cqw,67px); }.award-stickers { align-self:flex-end; padding-right:8px; margin-top:-3px; }.trophy-sticker { width:75px; height:86px; }.winner-sticker { width:102px; height:102px; }.isthmus-titlebar { padding:20px 18px; }.portfolio-page .isthmus-titlebar h3 { font-size:56px; }.isthmus-titlebar .portfolio-eyebrow { font-size:9px; }.isthmus-location { font-size:9px; }.ems-panel { min-height:300px; }.ems-panel figcaption { font-size:30px; top:14px; left:12px; max-width:calc(100% - 24px); }.ems-scenario { left:12px; bottom:12px; font-size:9px; }.isthmus-brief { padding:22px 18px; }.isthmus-brief h4 { font-size:37px; }.isthmus-evidence { padding:14px; }.shot-image { aspect-ratio:1.25; }.isthmus-shot figcaption { padding:12px; }.isthmus-shot figcaption strong { font-size:24px; }.isthmus-tech { font-size:8px; }
+}
+@container (max-width:350px) { .portfolio-page .isthmus-heading h2 { font-size:36px; } }

@@ -1,0 +1,29 @@
+.experience-companies { display:grid; gap:26px; }
+.company-card { --company-accent:#a9d5d6; min-width:0; border:4px solid var(--ink); box-shadow:6px 6px 0 var(--ink); background:var(--paper); }
+.company-card-1 { --company-accent:#ed9b9d; }.company-card-2 { --company-accent:#efd18b; }
+.company-card-header { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:22px 26px; border-bottom:3px solid var(--ink); background:radial-gradient(#19161f18 .8px,transparent 1px) 0 0 / 6px 6px,var(--company-accent); }
+.company-index { display:block; font:10px/1.5 ui-monospace,monospace; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+.portfolio-page .company-card-header h3 { font:clamp(29px,3.6cqw,46px)/1.05 Bangers,Impact,sans-serif; font-weight:400; margin:0; letter-spacing:.5px; }
+.company-role-count { flex-shrink:0; padding:8px 12px; background:var(--paper); border:2px solid var(--ink); font:600 13px/1.5 ui-monospace,monospace; transform:rotate(3deg); }
+.company-roles { display:flex; flex-wrap:wrap; }
+.company-role { flex:1 1 300px; min-width:0; padding:22px 26px; }
+.company-role + .company-role { border-left:1px solid #19161f40; }
+.company-role-date { font:10px/1.5 ui-monospace,monospace; color:#65565c; }
+.company-role h4 { font:28px/1.1 Bangers,Impact,sans-serif; font-weight:400; margin:11px 0 9px; }
+.company-role p { font-size:12px; margin:0; line-height:1.7; }
+.company-card .company-details { margin:0 26px 20px; }
+.company-details-content { padding-top:12px; max-width:950px; }
+.company-details-content h4 { margin:14px 0 10px; font:700 12px/1.6 ui-monospace,monospace; }
+.company-details-content li { font-size:12px; line-height:1.8; }
+@container (max-width:700px) {
+ .company-role { flex-basis:100%; padding:20px 22px; }.company-role + .company-role { border-left:0; border-top:1px solid #19161f30; }
+}
+@container (max-width:520px) {
+ .company-card-header { padding:20px 18px; gap:12px; align-items:flex-start; }.company-index { font-size:9px; }.company-role-count { font-size:12px; padding:7px 10px; }.portfolio-page .company-card-header h3 { font-size:30px; }.company-role { padding:20px 18px; }.company-role h4 { font-size:26px; }.company-card .company-details { margin:0 18px 20px; }
+}
+.company-role-single { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+.company-role-overview { min-width:0; }
+.company-terms { display:flex; flex-direction:column; align-items:flex-end; gap:8px; flex-shrink:0; text-align:right; font:11px/1.5 ui-monospace,monospace; color:var(--ink); }
+.company-terms { align-items:stretch; text-align:center; font-weight:600; }
+.company-terms > span { display:block; padding:7px 11px; border:2px solid var(--ink); background:#dce7e8; }
+@container (max-width:520px) { .company-role-single { gap:16px; flex-wrap:wrap; }.company-terms { margin-left:auto; }.company-role-overview { flex:1 1 190px; } }

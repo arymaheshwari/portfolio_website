@@ -1,0 +1,53 @@
+.portfolio-desktop { position: relative; overflow: hidden; color: #eee8df; background: radial-gradient(ellipse at 95% 100%, #71604d55, transparent 65%), linear-gradient(135deg, #242d35, #414449 65%, #5b5147); font: 16px/1.5 system-ui, sans-serif; text-align: left; border-radius: 2px; color-scheme: dark; }
+.portfolio-desktop * { box-sizing: border-box; }
+.desktop-menu { position: absolute; top: 0; left: 0; right: 0; height: 28px; display: flex; align-items: center; gap: 16px; padding: 0 12px; background: #ffffff0b; color: #d7d3cb; font-size: 12px; border-bottom: 1px solid #ffffff07; }
+.desktop-menu strong { font-weight: 600; }
+.desktop-night { margin-left: auto; opacity: .65; }
+.desktop-folders { position: absolute; inset: 28px 0 43px; padding: 10px 18px; display: grid; grid-template-columns: repeat(3, 86px); grid-auto-rows: 68px; align-content: start; gap: 10px 18px; }
+.desktop-folder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 1px solid transparent; background: transparent; border-radius: 7px; color: #eee8df; font: 14px/1.2 system-ui, sans-serif; cursor: pointer; padding: 4px; text-shadow: 0 1px 3px #0006; }
+.desktop-folder svg { width: 43px; height: 37px; filter: drop-shadow(0 3px 4px #0003); }
+.desktop-folder:hover { background: #ffffff0d; border-color: #ffffff12; }
+.portfolio-desktop button:focus-visible, .portfolio-desktop a:focus-visible { outline: 2px solid #d1b58b; outline-offset: 2px; }
+.desktop-dock { position: absolute; bottom: 0; left: 0; right: 0; height: 40px; padding: 0 14px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #ffffff0a; background: #1b202344; }
+.desktop-dock > span { font-size: 10px; letter-spacing: 1.4px; color: #b3aaa0; }
+.desktop-dock a { color: #ded6ca; text-decoration: none; display: flex; gap: 7px; align-items: center; font-size: 13px; }
+.desktop-dock svg { width: 17px; height: 20px; }
+.desktop-window { position: absolute; z-index: 2; inset: 37px 10px 9px; background: #282a2bf5; border: 1px solid #b4a38744; border-radius: 8px; box-shadow: 0 12px 30px #0005; display: flex; flex-direction: column; overflow: hidden; }
+.window-toolbar { display: flex; align-items: center; gap: 8px; flex-shrink: 0; height: 36px; padding: 0 10px; border-bottom: 1px solid #ffffff0b; background: #353638; }
+.window-toolbar h1 { font: 500 14px/1 system-ui, sans-serif; margin: 0; color: #e6dfd4; }
+.window-folder-dot { width: 10px; height: 8px; border-radius: 2px; }
+.window-toolbar button { margin-left: auto; width: 25px; height: 25px; border: 0; background: transparent; color: #d5cdc2; font-size: 23px; line-height: 1; cursor: pointer; border-radius: 4px; }
+.window-toolbar button:hover { background: #ffffff15; }
+.window-content { overflow: auto; padding: 18px 22px 26px; font-size: 16px; line-height: 1.6; scrollbar-width: thin; scrollbar-color: #777066 #282a2b; }
+.window-content p { margin: 8px 0 13px; }
+.window-intro { color: #bcb2a3; font: italic 18px Georgia, serif; margin: 0 0 20px !important; }
+.resume-entry + .resume-entry { border-top: 1px solid #ffffff13; margin-top: 22px; padding-top: 22px; }
+.resume-entry h2 { margin: 3px 0 5px; font: 600 19px/1.35 system-ui, sans-serif; color: #f0e7d9; }
+.entry-date { color: #afa393; font-size: 13px; }
+.entry-subtitle { color: #cdbb9c; font-size: 15px; margin: 0 0 7px !important; }
+.entry-focus { color: #aaa397; font-size: 14px; }
+.resume-entry ul { margin: 13px 0 16px; padding-left: 20px; }
+.resume-entry li { padding-left: 2px; margin: 0 0 8px; color: #d5d0c8; }
+.resume-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.resume-tags span { font-size: 13px; background: #b5a08014; border: 1px solid #b5a08024; color: #d5c6ae; padding: 3px 8px; border-radius: 5px; }
+.resume-entry .about-name { font: 28px/1.2 Georgia, serif; }
+.contact-links { display: flex; flex-direction: column; gap: 12px; overflow-wrap: anywhere; }
+.contact-links a, .resume-download { color: #dbc49f; text-underline-offset: 4px; }
+.resume-download { display: inline-block; margin-top: 8px; }
+.portfolio-desktop { container-type: inline-size; }
+@container (max-width: 360px) {
+  .desktop-menu { gap: 8px; }
+  .desktop-night { display: none; }
+  .desktop-folders { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; padding: 6px 10px; grid-auto-rows: 63px; }
+  .desktop-folder { font-size: 14px; }
+  .desktop-folder svg { width: 36px; height: 31px; }
+  .desktop-dock > span { font-size: 8px; letter-spacing: 1px; }
+  .window-content { padding: 12px 14px 20px; }
+}
+@container (max-width: 360px) {
+  .desktop-folders { inset: 28px 0 28px; grid-auto-rows: 42px; }
+  .desktop-folder { padding: 0; gap: 1px; }
+  .desktop-folder svg { width: 29px; height: 23px; }
+  .desktop-dock { height: 28px; justify-content: flex-end; }
+  .desktop-dock > span { display: none; }
+}
